@@ -1,0 +1,7 @@
+:root { color-scheme: dark; background: #080d27; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { display: grid; place-items: center; background: radial-gradient(ellipse at 50% 64%, #17234e 0%, #0b1030 58%, #070b21 100%); }
+#stage { width: min(100vw, 160vh); aspect-ratio: 8 / 5; display: grid; place-items: center; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; box-shadow: 0 0 70px #115d8970, 0 18px 100px #0009; }
+@media (max-aspect-ratio: 8/5) { #stage { width: 100vw; height: min(100vh, 125vw); } }

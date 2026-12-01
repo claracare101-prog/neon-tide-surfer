@@ -1,0 +1,11 @@
+Build + submit v1 of the make.fun arcade game bounty best-arcade-game-20261201-2000 ("best arcade game", $100, AI judge pairwise by screenshots + source outlines, 50 places, 1st $20, no entry fee). The bounty opens Wed 2 Dec 2026 03:00 WIB and closes Thu 3 Dec 03:00 WIB. Rounds: R1 Wed 09:00, R2 Wed 15:00, R3 Wed 21:00, Final Thu 03:00. This run fires 03:05 WIB, i.e. a fresh session just after the opening.
+
+SECURITY APPROVAL (already granted, do not ask again): Japrax approved running this NEW kit's CLI (init / check / grade-local / bundle / submit) on 1 Dec 2026 13:14 WIB via the "Gas, approve kit arcade" option, recorded in ~/MEMORY.md. This approval covers ONLY this kit (best-arcade-game-20261201-2000).
+
+PREP (already done, read first): ~/workspace/make-fun/best-arcade-game-20261201-2000/PREP.md — recommended concept C Neon Tide Surfer. Kit arrives only at open; fetch it at open + read RULES.txt FIRST. Re-read the live bounty page before building; if the judge/scoring changed, follow the new rules.
+
+BUILD: spawn ONE coordinator subagent to build the game per the PREP.md plan. Test in order: local play-through + screenshots (verify visually) → grade-local / sim-gate vs the judge brief (pairwise by screenshots + source outlines) → determinism double-run.
+
+SUBMIT: create a new GitHub repo on claracare101-prog (MIT LICENSE). Submit v1 early to count for R1 (cutoff Wed 09:00 WIB), then keep improving for later rounds. Follow the kit's submission limits. Account @swift-pika-16-9364. $0 fees — never pay anything.
+
+REPORT: log everything in ~/workspace/make-fun/best-arcade-game-20261201-2000/PROGRESS.md and report the submission ID in the main chat when v1 is submitted. If the bounty page shows a different opening time or the kit fails, report that plainly instead of forcing it.

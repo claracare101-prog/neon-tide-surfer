@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "name": "neon-tide-surfer",
+  "version": "1.0.0",
+  "description": "A one-screen neon-wave arcade runner",
+  "scripts": {
+    "serve": "node serve.ts",
+    "smoke": "node tests/smoke.mjs"
+  },
+  "type": "module"
+}
